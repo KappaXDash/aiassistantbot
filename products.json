@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "brand": "Apple",
+    "name": "MacBook Air 13\" M3 8GB 256GB",
+    "category": "laptop",
+    "price": 42990,
+    "specs": "Apple M3, 8 ГБ RAM, 256 ГБ SSD, 13.6\" Liquid Retina, до 18 год",
+    "stock": 5,
+    "badge": "sale"
+  },
+  {
+    "id": 2,
+    "brand": "Apple",
+    "name": "MacBook Air 13\" M3 16GB 512GB",
+    "category": "laptop",
+    "price": 54990,
+    "specs": "Apple M3, 16 ГБ RAM, 512 ГБ SSD, 13.6\" Liquid Retina, до 18 год",
+    "stock": 3,
+    "badge": ""
+  },
+  {
+    "id": 3,
+    "brand": "Apple",
+    "name": "MacBook Air 15\" M3",
+    "category": "laptop",
+    "price": 56990,
+    "specs": "Apple M3, 8 ГБ RAM, 256 ГБ SSD, 15.3\" Liquid Retina, до 18 год",
+    "stock": 3,
+    "badge": ""
+  },
+  {
+    "id": 4,
+    "brand": "Apple",
+    "name": "MacBook Pro 14\" M4",
+    "category": "laptop",
+    "price": 74990,
+    "specs": "Apple M4, 16 ГБ RAM, 512 ГБ SSD, 14.2\" Liquid Retina XDR, до 24 год",
+    "stock": 2,
+    "badge": "new"
+  },
+  {
+    "id": 5,
+    "brand": "ASUS",
+    "name": "VivoBook 15 F1504",
+    "category": "laptop",
+    "price": 18499,
+    "specs": "Intel Core i5-1235U, 16 ГБ RAM, 512 ГБ SSD, FHD IPS 15.6\"",
+    "stock": 8,
+    "badge": ""
+  },
+  {
+    "id": 6,
+    "brand": "ASUS",
+    "name": "VivoBook 16X K3605",
+    "category": "laptop",
+    "price": 22999,
+    "specs": "Intel Core i7-13700H, 16 ГБ RAM, 512 ГБ SSD, FHD IPS 16\", підсвітка",
+    "stock": 6,
+    "badge": ""
+  },
+  {
+    "id": 7,
+    "brand": "ASUS",
+    "name": "ZenBook 14 OLED",
+    "category": "laptop",
+    "price": 32999,
+    "specs": "Intel Core Ultra 5 125H, 16 ГБ RAM, 512 ГБ SSD, 14\" OLED 2.8K 120 Гц, 1.2 кг",
+    "stock": 5,
+    "badge": "new"
+  },
+  {
+    "id": 8,
+    "brand": "ASUS",
+    "name": "ROG Zephyrus G14",
+    "category": "laptop",
+    "price": 54999,
+    "specs": "AMD Ryzen 9 8945HS, 16 ГБ RAM, 1 ТБ SSD, RTX 4060, 14\" OLED 165 Гц",
+    "stock": 3,
+    "badge": "hot"
+  },
+  {
+    "id": 9,
+    "brand": "Lenovo",
+    "name": "IdeaPad 3 15ALC6",
+    "category": "laptop",
+    "price": 14990,
+    "specs": "AMD Ryzen 5 5500U, 8 ГБ RAM, 256 ГБ SSD, FHD 15.6\", бюджетний",
+    "stock": 12,
+    "badge": ""
+  },
+  {
+    "id": 10,
+    "brand": "Lenovo",
+    "name": "IdeaPad 5 Pro 14",
+    "category": "laptop",
+    "price": 27999,
+    "specs": "AMD Ryzen 7 7745H, 16 ГБ RAM, 512 ГБ SSD, 14\" 2.8K OLED 90 Гц",
+    "stock": 5,
+    "badge": ""
+  },
+  {
+    "id": 11,
+    "brand": "Lenovo",
+    "name": "ThinkPad E16 Gen 2",
+    "category": "laptop",
+    "price": 29999,
+    "specs": "Intel Core Ultra 5 125U, 16 ГБ RAM, 512 ГБ SSD, 16\" IPS, бізнес-клас",
+    "stock": 6,
+    "badge": ""
+  },
+  {
+    "id": 12,
+    "brand": "Lenovo",
+    "name": "Legion 5 Gen 9",
+    "category": "laptop",
+    "price": 47999,
+    "specs": "AMD Ryzen 7 8745H, 16 ГБ RAM, 512 ГБ SSD, RTX 4060, 15.6\" IPS 165 Гц",
+    "stock": 4,
+    "badge": "hot"
+  },
+  {
+    "id": 13,
+    "brand": "HP",
+    "name": "Laptop 15s-fq5",
+    "category": "laptop",
+    "price": 13999,
+    "specs": "Intel Core i3-1215U, 8 ГБ RAM, 256 ГБ SSD, FHD 15.6\", бюджетний",
+    "stock": 10,
+    "badge": ""
+  },
+  {
+    "id": 14,
+    "brand": "HP",
+    "name": "Pavilion 15-eh3",
+    "category": "laptop",
+    "price": 19999,
+    "specs": "AMD Ryzen 5 7530U, 16 ГБ RAM, 512 ГБ SSD, FHD IPS 15.6\", підсвітка",
+    "stock": 7,
+    "badge": ""
+  },
+  {
+    "id": 15,
+    "brand": "HP",
+    "name": "OMEN 16",
+    "category": "laptop",
+    "price": 52999,
+    "specs": "Intel Core i7-13700HX, 16 ГБ RAM, 1 ТБ SSD, RTX 4070, 16.1\" QHD 165 Гц",
+    "stock": 2,
+    "badge": ""
+  },
+  {
+    "id": 16,
+    "brand": "Dell",
+    "name": "Inspiron 15 3535",
+    "category": "laptop",
+    "price": 16499,
+    "specs": "AMD Ryzen 5 7530U, 8 ГБ RAM, 512 ГБ SSD, FHD 15.6\"",
+    "stock": 9,
+    "badge": ""
+  },
+  {
+    "id": 17,
+    "brand": "Dell",
+    "name": "XPS 13 Plus",
+    "category": "laptop",
+    "price": 58999,
+    "specs": "Intel Core Ultra 7 155H, 16 ГБ RAM, 512 ГБ SSD, 13.4\" OLED 3.5K, 1.26 кг",
+    "stock": 2,
+    "badge": "new"
+  },
+  {
+    "id": 18,
+    "brand": "MSI",
+    "name": "Thin 15 B12UC",
+    "category": "laptop",
+    "price": 24999,
+    "specs": "Intel Core i5-12450H, 8 ГБ RAM, 512 ГБ SSD, RTX 3050, 15.6\" FHD 144 Гц",
+    "stock": 6,
+    "badge": ""
+  },
+  {
+    "id": 19,
+    "brand": "MSI",
+    "name": "Raider GE78 HX",
+    "category": "laptop",
+    "price": 89999,
+    "specs": "Intel Core i9-14900HX, 32 ГБ RAM, 2 ТБ SSD, RTX 4080, 17\" QHD 240 Гц",
+    "stock": 1,
+    "badge": "hot"
+  },
+  {
+    "id": 20,
+    "brand": "Acer",
+    "name": "Aspire 5 A515-58M",
+    "category": "laptop",
+    "price": 17499,
+    "specs": "Intel Core i5-1335U, 16 ГБ RAM, 512 ГБ SSD, FHD IPS 15.6\", бюджетний",
+    "stock": 11,
+    "badge": ""
+  },
+  {
+    "id": 21,
+    "brand": "Apple",
+    "name": "iPhone 16 Pro Max 256 ГБ",
+    "category": "phone",
+    "price": 55999,
+    "specs": "A18 Pro, 256 ГБ, камера 48 МП, titanium, 6.9\", Dynamic Island, USB-C",
+    "stock": 2,
+    "badge": "new"
+  },
+  {
+    "id": 22,
+    "brand": "Apple",
+    "name": "iPhone 16 Pro 256 ГБ",
+    "category": "phone",
+    "price": 47999,
+    "specs": "A18 Pro, 256 ГБ, камера 48 МП, titanium, 6.3\", Dynamic Island, USB-C",
+    "stock": 3,
+    "badge": "new"
+  },
+  {
+    "id": 23,
+    "brand": "Apple",
+    "name": "iPhone 16 128 ГБ",
+    "category": "phone",
+    "price": 36999,
+    "specs": "A18, 128 ГБ, камера 48 МП, Dynamic Island, Action Button, iOS 18",
+    "stock": 6,
+    "badge": ""
+  },
+  {
+    "id": 24,
+    "brand": "Apple",
+    "name": "iPhone 15 128 ГБ",
+    "category": "phone",
+    "price": 28999,
+    "specs": "A16 Bionic, 128 ГБ, камера 48 МП, Dynamic Island, USB-C",
+    "stock": 9,
+    "badge": "sale"
+  },
+  {
+    "id": 25,
+    "brand": "Apple",
+    "name": "iPhone 14 128 ГБ",
+    "category": "phone",
+    "price": 22999,
+    "specs": "A15 Bionic, 128 ГБ, камера 12 МП, 6.1\", Lightning, хороша ціна",
+    "stock": 7,
+    "badge": "sale"
+  },
+  {
+    "id": 26,
+    "brand": "Samsung",
+    "name": "Galaxy S25 Ultra 256 ГБ",
+    "category": "phone",
+    "price": 54999,
+    "specs": "Snapdragon 8 Elite, 12 ГБ RAM, камера 200 МП, S Pen, Galaxy AI, 6.9\"",
+    "stock": 4,
+    "badge": "new"
+  },
+  {
+    "id": 27,
+    "brand": "Samsung",
+    "name": "Galaxy S25 256 ГБ",
+    "category": "phone",
+    "price": 34999,
+    "specs": "Snapdragon 8 Elite, 12 ГБ RAM, камера 50 МП, Galaxy AI, Android 15",
+    "stock": 7,
+    "badge": "hot"
+  },
+  {
+    "id": 28,
+    "brand": "Samsung",
+    "name": "Galaxy S24 FE 128 ГБ",
+    "category": "phone",
+    "price": 19999,
+    "specs": "Exynos 2500, 8 ГБ RAM, камера 50 МП, AMOLED 120 Гц, 4700 мАг",
+    "stock": 8,
+    "badge": ""
+  },
+  {
+    "id": 29,
+    "brand": "Samsung",
+    "name": "Galaxy A55 256 ГБ",
+    "category": "phone",
+    "price": 14999,
+    "specs": "Exynos 1480, 8 ГБ RAM, AMOLED 120 Гц, камера 50 МП, 5000 мАг",
+    "stock": 14,
+    "badge": ""
+  },
+  {
+    "id": 30,
+    "brand": "Samsung",
+    "name": "Galaxy A35 128 ГБ",
+    "category": "phone",
+    "price": 10999,
+    "specs": "Exynos 1380, 6 ГБ RAM, AMOLED 120 Гц, камера 50 МП, 5000 мАг",
+    "stock": 18,
+    "badge": ""
+  },
+  {
+    "id": 31,
+    "brand": "Xiaomi",
+    "name": "Xiaomi 15 256 ГБ",
+    "category": "phone",
+    "price": 34999,
+    "specs": "Snapdragon 8 Elite, 12 ГБ RAM, камера Leica 50 МП, AMOLED 120 Гц, 5400 мАг",
+    "stock": 4,
+    "badge": "new"
+  },
+  {
+    "id": 32,
+    "brand": "Xiaomi",
+    "name": "Xiaomi 14T 256 ГБ",
+    "category": "phone",
+    "price": 22999,
+    "specs": "Dimensity 8300-Ultra, 12 ГБ RAM, камера Leica 50 МП, AMOLED 144 Гц, 5000 мАг",
+    "stock": 8,
+    "badge": ""
+  },
+  {
+    "id": 33,
+    "brand": "Xiaomi",
+    "name": "Redmi Note 14 Pro 256 ГБ",
+    "category": "phone",
+    "price": 11499,
+    "specs": "Snapdragon 7s Gen 3, 8 ГБ RAM, AMOLED 120 Гц, камера 50 МП, 5500 мАг",
+    "stock": 15,
+    "badge": ""
+  },
+  {
+    "id": 34,
+    "brand": "Xiaomi",
+    "name": "Redmi 13C 128 ГБ",
+    "category": "phone",
+    "price": 5499,
+    "specs": "MediaTek Helio G85, 4 ГБ RAM, камера 50 МП, 5000 мАг, бюджетний",
+    "stock": 22,
+    "badge": ""
+  },
+  {
+    "id": 35,
+    "brand": "Google",
+    "name": "Pixel 9 Pro 128 ГБ",
+    "category": "phone",
+    "price": 42999,
+    "specs": "Google Tensor G4, 16 ГБ RAM, камера 50 МП, OLED 120 Гц, 7 років оновлень",
+    "stock": 3,
+    "badge": "new"
+  },
+  {
+    "id": 36,
+    "brand": "Google",
+    "name": "Pixel 9 128 ГБ",
+    "category": "phone",
+    "price": 32999,
+    "specs": "Google Tensor G4, 12 ГБ RAM, камера 50 МП, OLED 120 Гц, 7 років оновлень",
+    "stock": 5,
+    "badge": ""
+  },
+  {
+    "id": 37,
+    "brand": "OnePlus",
+    "name": "OnePlus 13 256 ГБ",
+    "category": "phone",
+    "price": 29999,
+    "specs": "Snapdragon 8 Elite, 12 ГБ RAM, камера Hasselblad 50 МП, зарядка 100 Вт, 6000 мАг",
+    "stock": 6,
+    "badge": ""
+  },
+  {
+    "id": 38,
+    "brand": "Nothing",
+    "name": "Nothing Phone (3a) 128 ГБ",
+    "category": "phone",
+    "price": 13999,
+    "specs": "Snapdragon 7s Gen 3, 8 ГБ RAM, камера 50 МП, Glyph Interface, 5000 мАг",
+    "stock": 7,
+    "badge": "new"
+  },
+  {
+    "id": 39,
+    "brand": "Sony",
+    "name": "Xperia 1 VI 256 ГБ",
+    "category": "phone",
+    "price": 44999,
+    "specs": "Snapdragon 8 Gen 3, 12 ГБ RAM, камера Zeiss 52 МП, 4K OLED, 5000 мАг",
+    "stock": 3,
+    "badge": ""
+  },
+  {
+    "id": 40,
+    "brand": "Motorola",
+    "name": "Edge 50 Pro 256 ГБ",
+    "category": "phone",
+    "price": 15999,
+    "specs": "Snapdragon 7s Gen 2, 12 ГБ RAM, камера 50 МП, OLED 144 Гц, зарядка 125 Вт",
+    "stock": 9,
+    "badge": ""
+  },
+  {
+    "id": 41,
+    "brand": "Sony",
+    "name": "WH-1000XM5",
+    "category": "audio",
+    "price": 9999,
+    "specs": "Повнорозмірні, ANC, 30 год, Bluetooth 5.2, швидка зарядка",
+    "stock": 6,
+    "badge": "hot"
+  },
+  {
+    "id": 42,
+    "brand": "Sony",
+    "name": "WH-1000XM4",
+    "category": "audio",
+    "price": 7499,
+    "specs": "Повнорозмірні, ANC, 30 год, Bluetooth 5.0, мультипристрій",
+    "stock": 8,
+    "badge": "sale"
+  },
+  {
+    "id": 43,
+    "brand": "Apple",
+    "name": "AirPods Pro 2",
+    "category": "audio",
+    "price": 8499,
+    "specs": "Вкладки, ANC, Adaptive Audio, MagSafe, до 30 год з кейсом",
+    "stock": 9,
+    "badge": ""
+  },
+  {
+    "id": 44,
+    "brand": "Apple",
+    "name": "AirPods 4",
+    "category": "audio",
+    "price": 5499,
+    "specs": "Вкладки, ANC, USB-C кейс, до 30 год з кейсом, H2 чіп",
+    "stock": 12,
+    "badge": "new"
+  },
+  {
+    "id": 45,
+    "brand": "Samsung",
+    "name": "Galaxy Buds3 Pro",
+    "category": "audio",
+    "price": 6999,
+    "specs": "Вкладки, ANC, 6 год + 24 год з кейсом, Bluetooth 5.4, Hi-Fi звук",
+    "stock": 10,
+    "badge": ""
+  },
+  {
+    "id": 46,
+    "brand": "Bose",
+    "name": "QuietComfort 45",
+    "category": "audio",
+    "price": 10999,
+    "specs": "Повнорозмірні, ANC, 24 год, Bluetooth 5.1, преміум звук",
+    "stock": 4,
+    "badge": ""
+  },
+  {
+    "id": 47,
+    "brand": "Jabra",
+    "name": "Evolve2 55",
+    "category": "audio",
+    "price": 8999,
+    "specs": "Повнорозмірні, ANC, 49 год, Bluetooth 5.0, для роботи та дзвінків",
+    "stock": 5,
+    "badge": ""
+  },
+  {
+    "id": 48,
+    "brand": "JBL",
+    "name": "Tune 770NC",
+    "category": "audio",
+    "price": 3499,
+    "specs": "Повнорозмірні, ANC, 70 год, Bluetooth 5.3, бюджетний вибір",
+    "stock": 14,
+    "badge": ""
+  },
+  {
+    "id": 49,
+    "brand": "Xiaomi",
+    "name": "Buds 5 Pro",
+    "category": "audio",
+    "price": 4299,
+    "specs": "Вкладки, ANC, 9 год + 30 год з кейсом, Hi-Res Audio, Bluetooth 5.4",
+    "stock": 11,
+    "badge": "new"
+  },
+  {
+    "id": 50,
+    "brand": "Sennheiser",
+    "name": "Momentum 4 Wireless",
+    "category": "audio",
+    "price": 11499,
+    "specs": "Повнорозмірні, ANC, 60 год, Bluetooth 5.2, преміум звук, складані",
+    "stock": 3,
+    "badge": ""
+  }
+]
